@@ -1,8 +1,8 @@
 cask "rancher-runway" do
-  version "1.3.6"
-  sha256 "577b9cf76c487cce0a366ccfae8a370d5eac1631d051bc3de2bb1013e9ba1256"
+  version "2.0.0"
+  sha256 "4dd7d206b4e1acf2bee92c3e4e0ff4d0cbf7ad65a13f2382127bea041ed10834"
 
-  url "https://github.com/brudnak/rancher-runway/releases/download/v1.3.6/Rancher-Runway-1.3.6-macOS-universal.dmg"
+  url "https://github.com/brudnak/rancher-runway/releases/download/v2.0.0/Rancher-Runway-2.0.0-macOS-universal.dmg"
   name "Rancher Runway"
   desc "Provision and validate disposable Rancher environments"
   homepage "https://github.com/brudnak/rancher-runway"
